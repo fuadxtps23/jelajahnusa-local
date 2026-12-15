@@ -1,0 +1,12 @@
+booking_id,customer_name,destination,booking_date,total_price,payment_method,status
+B001,Alya,Bali,2026-01-05,1250000,transfer,CONFIRMED
+B002,Bima,Yogyakarta,2026-01-12,850000,ewallet,CONFIRMED
+B003,Citra,Bali,2026-02-02,1500000,transfer,CANCELLED
+B004,Doni,Lombok,2026-02-14,2100000,card,CONFIRMED
+B005,Eka,Yogyakarta,2026-03-01,950000,ewallet,CONFIRMED
+B006,Fajar,Bali,2026-03-18,1750000,card,CONFIRMED
+B007,Gita,Lombok,2026-04-02,1800000,transfer,CONFIRMED
+B008,Hana,Bandung,2026-04-12,650000,ewallet,CANCELLED
+B009,Iwan,Bali,2026-05-09,1350000,card,CONFIRMED
+B010,Joko,Yogyakarta,2026-05-22,900000,transfer,CONFIRMED
+B010,Joko,Yogyakarta,2026-05-22,900000,transfer,CONFIRMED

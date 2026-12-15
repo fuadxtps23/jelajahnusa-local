@@ -1,0 +1,20 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      nodejs: 20
+    commands:
+      - cd api
+      - npm install
+  pre_build:
+    commands:
+      - npm test
+      - cd ..
+      - echo "Local demo: set AWS_ACCOUNT_ID, AWS_REGION, and ECR_REPOSITORY in real CodeBuild."
+  build:
+    commands:
+      - docker build -t jn-booking-api:local ./api
+      - echo "Image built locally. ECR push is intentionally omitted from this local example."
+artifacts:
+  files:
+    - '**/*'

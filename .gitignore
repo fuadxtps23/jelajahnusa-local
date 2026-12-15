@@ -1,0 +1,33 @@
+storage/*
+!storage/.gitkeep
+.env
+node_modules/
+__pycache__/
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+
+# Python virtual environment
+.venv/
+venv/
+
+# Generated analytics
+analytics/*.parquet
+analytics/*.csv
+analytics/*.json
+
+# Logs
+*.log
+orchestration/logs/*.json
+
+# OS & editor
+.DS_Store
+.idea/
+.vscode/
